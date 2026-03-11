@@ -36,7 +36,7 @@ request.ts  ─── loads & merges all JSONs for the locale
 1. **`src/lib/i18n/routing.ts`** — single source of truth for supported locales and default locale (`en`/`fr`)
 2. **`src/lib/i18n/request.ts`** — `getRequestConfig` that merges all JSON dictionaries for the current locale. **Add new page files here** in the `files` array.
 3. **`src/lib/i18n/navigation.ts`** — exports `Link`, `useRouter`, `usePathname`, `redirect` bound to the routing config. Always import navigation from here, never from `next/navigation` or `next/link`.
-4. **`proxy.ts`** (root) — middleware logic using `createMiddleware(routing)`. `middleware.ts` (root) re-exports from it — Next.js requires `middleware.ts` at the root.
+4. **`proxy.ts`** (root) — Next.js 16 renamed `middleware.ts` to `proxy.ts` and deprecated `export default` in favour of a named `export function proxy()`. Wraps `createMiddleware(routing)` from next-intl. Never create a `middleware.ts`.
 
 ### Adding a new page with translations
 

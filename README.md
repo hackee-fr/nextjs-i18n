@@ -148,24 +148,33 @@ Utiliser ces exports à la place de `next/link` et `next/navigation` dans vos co
 
 ---
 
-### 7. Middleware
+### 7. Proxy (Middleware)
 
-Next.js **exige** un fichier `middleware.ts` à la racine du projet.
-La logique est isolée dans `proxy.ts` et re-exportée :
+En Next.js 16, `middleware.ts` est **déprécié et renommé en `proxy.ts`**. L'export par défaut est remplacé par une **fonction nommée `proxy()`**.
 
-**`proxy.ts`**
+**`proxy.ts`** à la racine du projet :
+
 ```ts
 import createMiddleware from 'next-intl/middleware';
 import { routing } from './src/lib/i18n/routing';
+import type { NextRequest } from 'next/server';
 
-export default createMiddleware(routing);
+const handler = createMiddleware(routing);
+
+export function proxy(request: NextRequest) {
+  return handler(request);
+}
 
 export const config = {
   matcher: ['/((?!api|_next|.*\\..*).*)'],
 };
 ```
 
+> `middleware.ts` / `export default` sont dépréciés depuis Next.js 16.0.0. Utiliser exclusivement `proxy.ts` + `export function proxy()`.
+
 > Le `matcher` exclut les routes API, les assets Next.js et les fichiers statiques.
+
+> Pour migrer un projet existant : `npx @next/codemod@canary middleware-to-proxy .`
 
 ---
 
