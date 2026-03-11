@@ -1,0 +1,83 @@
+{
+  "nav": {
+    "brand": "Démo i18n",
+    "features": "Fonctionnalités",
+    "formats": "Formats",
+    "about": "À propos"
+  },
+  "hero": {
+    "badge": "Construit avec next-intl",
+    "title": "L'internationalisation simplifiée",
+    "subtitle": "Une démo complète de next-intl avec l'App Router — traductions, pluralisation, formatage des dates et nombres, tout en un seul endroit.",
+    "cta": "Explorer les fonctionnalités",
+    "secondary": "Voir sur GitHub"
+  },
+  "features": {
+    "title": "Ce qui est inclus",
+    "subtitle": "Tout ce qu'il faut pour créer une app Next.js multilingue",
+    "items": {
+      "translations": {
+        "title": "Traductions",
+        "description": "Traductions clé-valeur simples chargées par locale depuis des dictionnaires JSON."
+      },
+      "pluralization": {
+        "title": "Pluralisation",
+        "description": "Gérez les formes singulier, quelques et pluriel avec la syntaxe ICU."
+      },
+      "formats": {
+        "title": "Dates & Nombres",
+        "description": "Formatez les dates, devises et nombres selon les conventions de chaque locale."
+      },
+      "routing": {
+        "title": "Routage par locale",
+        "description": "Détection automatique de la locale et routage via le middleware next-intl."
+      },
+      "typescript": {
+        "title": "Typage strict",
+        "description": "Support TypeScript complet avec autocomplétion sur vos clés de traduction."
+      },
+      "ssr": {
+        "title": "Server Components",
+        "description": "Compatible nativement avec les React Server Components — aucun surcoût client."
+      }
+    }
+  },
+  "counter": {
+    "title": "Pluralisation",
+    "subtitle": "La syntaxe ICU gère automatiquement toutes les formes plurielles",
+    "label": "Vous avez {count, plural, =0 {aucun message} one {# message} other {# messages}} dans votre boîte de réception.",
+    "decrement": "−",
+    "increment": "+"
+  },
+  "formats": {
+    "title": "Formatage selon la locale",
+    "subtitle": "Les dates, nombres et devises s'adaptent à la locale active",
+    "date": {
+      "label": "Date d'aujourd'hui",
+      "style": "full"
+    },
+    "number": {
+      "label": "Grand nombre"
+    },
+    "currency": {
+      "label": "Prix en USD"
+    },
+    "relative": {
+      "label": "Temps relatif",
+      "value": "il y a 3 jours"
+    }
+  },
+  "stats": {
+    "title": "Approuvé par les développeurs",
+    "items": {
+      "locales": { "value": "2", "label": "Locales" },
+      "keys": { "value": "50+", "label": "Clés de traduction" },
+      "components": { "value": "6", "label": "Composants" },
+      "ssr": { "value": "100%", "label": "Rendu côté serveur" }
+    }
+  },
+  "footer": {
+    "built": "Construit avec Next.js & next-intl",
+    "switch": "Changez de langue pour voir les différences"
+  }
+}

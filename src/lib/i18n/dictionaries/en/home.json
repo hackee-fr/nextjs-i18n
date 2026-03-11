@@ -1,0 +1,83 @@
+{
+  "nav": {
+    "brand": "i18n Demo",
+    "features": "Features",
+    "formats": "Formats",
+    "about": "About"
+  },
+  "hero": {
+    "badge": "Built with next-intl",
+    "title": "Internationalization made simple",
+    "subtitle": "A fully working demo of next-intl with App Router — translations, pluralization, date & number formatting, all in one place.",
+    "cta": "Explore features",
+    "secondary": "View on GitHub"
+  },
+  "features": {
+    "title": "What's included",
+    "subtitle": "Everything you need to build a multilingual Next.js app",
+    "items": {
+      "translations": {
+        "title": "Translations",
+        "description": "Simple key-value translations loaded per locale from JSON dictionaries."
+      },
+      "pluralization": {
+        "title": "Pluralization",
+        "description": "Handle singular, few, and plural forms with ICU message syntax."
+      },
+      "formats": {
+        "title": "Date & Numbers",
+        "description": "Format dates, currencies, and numbers according to each locale's conventions."
+      },
+      "routing": {
+        "title": "Locale Routing",
+        "description": "Automatic locale detection and routing via next-intl middleware."
+      },
+      "typescript": {
+        "title": "Type Safety",
+        "description": "Full TypeScript support with autocompletion for your translation keys."
+      },
+      "ssr": {
+        "title": "Server Components",
+        "description": "Works natively with React Server Components — no client overhead."
+      }
+    }
+  },
+  "counter": {
+    "title": "Pluralization",
+    "subtitle": "ICU message syntax handles all plural forms automatically",
+    "label": "You have {count, plural, =0 {no messages} one {# message} other {# messages}} in your inbox.",
+    "decrement": "−",
+    "increment": "+"
+  },
+  "formats": {
+    "title": "Locale-aware formatting",
+    "subtitle": "Dates, numbers, and currencies adapt to the active locale",
+    "date": {
+      "label": "Today's date",
+      "style": "full"
+    },
+    "number": {
+      "label": "Large number"
+    },
+    "currency": {
+      "label": "Price in USD"
+    },
+    "relative": {
+      "label": "Relative time",
+      "value": "3 days ago"
+    }
+  },
+  "stats": {
+    "title": "Trusted by developers",
+    "items": {
+      "locales": { "value": "2", "label": "Locales" },
+      "keys": { "value": "50+", "label": "Translation keys" },
+      "components": { "value": "6", "label": "Components" },
+      "ssr": { "value": "100%", "label": "Server-side rendered" }
+    }
+  },
+  "footer": {
+    "built": "Built with Next.js & next-intl",
+    "switch": "Switch language to see changes"
+  }
+}

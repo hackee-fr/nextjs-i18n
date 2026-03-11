@@ -1,0 +1,9 @@
+{
+  "notFound": {
+    "code": "404",
+    "title": "Page not found",
+    "subtitle": "The page you're looking for doesn't exist or has been moved.",
+    "back": "Back to home",
+    "hint": "If you think this is a mistake, check the URL or go back."
+  }
+}
