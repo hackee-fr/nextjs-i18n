@@ -44,7 +44,6 @@ Demo SPA d'internationalisation avec Next.js 16, App Router et next-intl v4.
 │       └── globals.css
 │
 ├── proxy.ts                    # Logique du middleware next-intl
-├── middleware.ts               # Re-export de proxy.ts (requis par Next.js)
 └── next.config.ts              # Plugin next-intl configuré
 ```
 
@@ -164,11 +163,6 @@ export default createMiddleware(routing);
 export const config = {
   matcher: ['/((?!api|_next|.*\\..*).*)'],
 };
-```
-
-**`middleware.ts`**
-```ts
-export { default, config } from './proxy';
 ```
 
 > Le `matcher` exclut les routes API, les assets Next.js et les fichiers statiques.
